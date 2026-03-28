@@ -1,4 +1,10 @@
 .env
-Nul
+.env.local
+NUL
 token.json
 credentials.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
